@@ -1,0 +1,13 @@
+{
+  "streak": {
+    "current": 0,
+    "longest": 0,
+    "lastStudyDate": null
+  },
+  "overall": {
+    "totalReviews": 0,
+    "totalCorrect": 0,
+    "accuracy": null
+  },
+  "sessions": []
+}
